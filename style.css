@@ -62,3 +62,8 @@ footer{margin-top:52px;padding:22px 0}
 .character-gallery{gap:24px}.character-pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.character-pairs a{display:block;cursor:zoom-in}.character-pairs img{background:white}
 .character-gallery figcaption{margin:10px 0 0}
 @media(max-width:600px){.character-series{grid-template-columns:repeat(2,minmax(0,1fr))}.character-pairs{grid-template-columns:1fr;gap:12px}.character-gallery{gap:20px}}
+
+/* Author illustrations */
+.art-gallery{display:grid;gap:36px}.art-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.art-row figure{margin:0;min-width:0}.art-row a{display:block;cursor:zoom-in}.art-row img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain;object-position:center; background:transparent}.art-row figcaption{font-size:14px;line-height:1.45;margin:10px 0 0;color:var(--ink)}.art-note{color:var(--muted)}.art-wide{grid-template-columns:1fr}.art-wide img{max-height:none}.art-concept{grid-template-columns:minmax(0,1fr) minmax(0,2.5fr);align-items:center}.art-concept img{max-height:none}.illustrations .description{margin-bottom:0}.header .site-nav{flex-shrink:0}.header .wordmark{min-width:0}
+@media(max-width:600px){.art-gallery{gap:28px}.art-row,.art-concept{grid-template-columns:1fr;gap:24px}.art-row img{max-height:none}.art-row figcaption{font-size:13px}.header{height:auto;min-height:62px;flex-wrap:wrap;gap:9px 12px;padding:13px 0}.header .site-nav{gap:14px}.header .wordmark{flex:0 0 auto}}
+@media(max-width:420px){.header .site-nav{width:100%;justify-content:flex-start;gap:20px}}
